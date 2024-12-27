@@ -1,0 +1,1 @@
+DROP TABLE IF EXISTS 数据库名.表名;

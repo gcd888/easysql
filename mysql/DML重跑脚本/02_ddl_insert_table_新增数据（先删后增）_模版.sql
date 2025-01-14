@@ -1,2 +1,0 @@
-DELETE FROM 表名 WHERE 主键条件;
-INSERT INTO 表名(列名) VALUES (列名);
